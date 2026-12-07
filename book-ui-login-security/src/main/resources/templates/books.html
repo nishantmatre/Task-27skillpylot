@@ -1,0 +1,4 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Book UI | Library</title><link rel="stylesheet" th:href="@{/css/style.css}"></head>
+<body><header class="top"><div class="brand">📚 Book UI</div><form th:action="@{/logout}" method="post"><button class="secondary" type="submit">Logout</button></form></header>
+<main class="content"><h1>Your Book Collection</h1><p class="muted">This protected page is visible only after authentication.</p><section class="cards"><article class="book" th:each="book : ${books}"><div class="cover">📖</div><span class="tag" th:text="${book.category}">Category</span><h2 th:text="${book.title}">Title</h2><p th:text="${book.author}">Author</p></article></section></main></body></html>

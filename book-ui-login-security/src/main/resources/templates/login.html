@@ -1,0 +1,8 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Book UI | Login</title><link rel="stylesheet" th:href="@{/css/style.css}"></head>
+<body><main class="panel login"><div class="brand">📚 Book UI</div><h1>Welcome back</h1><p>Sign in to view your book collection.</p>
+<div class="notice error" th:if="${param.error}">Invalid username or password.</div><div class="notice" th:if="${param.logout}">You have been logged out.</div>
+<form th:action="@{/login}" method="post"><label for="username">Username</label><input id="username" name="username" type="text" autocomplete="username" required>
+<label for="password">Password</label><input id="password" name="password" type="password" autocomplete="current-password" required>
+<button type="submit">Sign in</button></form><small>Demo account: <b>student</b> / <b>password123</b></small></main></body></html>
